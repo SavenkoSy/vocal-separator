@@ -1,0 +1,13 @@
+.venv/
+models/
+__pycache__/
+*.pyc
+# Claude Code local config
+.claude/
+CLAUDE.md
+# macOS
+.DS_Store
+# per-track working/output artifacts
+_tmp/
+data/
+separated_vocal.wav

@@ -1,0 +1,14 @@
+# Vocal-separation toolchain for Apple Silicon (M-series).
+#
+# Install into a project-local venv:
+#   python3 -m venv .venv
+#   ./.venv/bin/python -m pip install --upgrade pip
+#   ./.venv/bin/python -m pip install -r requirements.txt
+#
+# NOTE: the [cpu] extra is the *correct* choice for Apple Silicon. Despite the
+# name it pulls a CoreML-capable onnxruntime and a PyTorch wheel with MPS
+# support. The [gpu] extra is CUDA-only and must not be used on a Mac.
+#
+# numpy / soundfile come in transitively via audio-separator and are used by
+# the ensemble stage of separate_vocal.py.
+audio-separator[cpu]==0.44.2
